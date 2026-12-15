@@ -68,5 +68,7 @@ Sou um Desenvolvedor Full Stack apaixonado por construir aplicações resiliente
 
 ### 📫 Como me encontrar
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/willon-freitas/): https://www.linkedin.com/in/willon-freitas/
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:willonrf@gmail.com): willonrf@gmail.com
+| Canal | Contato |
+| :--- | :--- |
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/willon-freitas/) | [linkedin.com/in/willon-freitas](https://www.linkedin.com/in/willon-freitas/) |
+| [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:willonrf@gmail.com) | `willonrf@gmail.com` |
